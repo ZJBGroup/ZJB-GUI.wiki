@@ -33,7 +33,9 @@
 
 2. 打开工作空间
 
-若您已经通过数字孪生脑平台建立了其他的工作空间，可以通过“标题栏->Open->WorkSpace”或者“Welcome页->Open Workspace”操作，打开您本地已有的工作空间。此外，您还可以通过“标题栏->Open”或者“Welcome页->RECENT”快捷的打开您近期打开过的工作空间。<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700205392217-53bea343-18fa-4803-b3f2-bb6202a8e3a2.png#averageHue=%2321201d&clientId=ud61fefda-3ef2-4&from=paste&height=600&id=u23824901&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=263944&status=done&style=none&taskId=ue9e7b409-2269-4bd6-95cc-1c5250ad1c0&title=&width=920)
+若您已经通过数字孪生脑平台建立了其他的工作空间，可以通过“标题栏->Open->WorkSpace”或者“Welcome页->Open Workspace”操作，打开您本地已有的工作空间。此外，您还可以通过“标题栏->Open”或者“Welcome页->RECENT”快捷的打开您近期打开过的工作空间。
+
+<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700205392217-53bea343-18fa-4803-b3f2-bb6202a8e3a2.png#averageHue=%2321201d&clientId=ud61fefda-3ef2-4&from=paste&height=600&id=u23824901&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=263944&status=done&style=none&taskId=ue9e7b409-2269-4bd6-95cc-1c5250ad1c0&title=&width=920)
 <a name="IYZM3"></a>
 ### 数字孪生脑页面
 通过点击导航栏 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201274471-b07ad81d-91b0-4c33-955d-c925bfa50a3e.png#averageHue=%23363636&clientId=ud61fefda-3ef2-4&from=paste&height=24&id=WEXOW&originHeight=45&originWidth=49&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=897&status=done&style=none&taskId=u4a67941b-d813-42e8-a76b-b62a45c81a6&title=&width=26.133333333333333) 按钮，进入到数字孪生脑页面。
@@ -47,10 +49,13 @@
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700211597630-b62432aa-ee4b-4506-b827-2c836cd4d3cb.png#averageHue=%23262626&clientId=ua9419262-3734-4&from=paste&height=600&id=ue30501b5&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=134648&status=done&style=none&taskId=u1b478d21-a46d-4ee0-b7aa-7a06e46bb2e&title=&width=920)
 <a name="vQPGR"></a>
 ### 脑图谱页面
-在打开工作空间的情况下，通过点击导航栏 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201321710-8eeb0a77-7d19-4708-813b-412199b8e104.png#averageHue=%23323232&clientId=ud61fefda-3ef2-4&from=paste&height=22&id=a0pRG&originHeight=42&originWidth=43&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=452&status=done&style=none&taskId=u8307d055-b29e-436a-bea3-eff25558274&title=&width=22.933333333333334) 按钮，进入到脑图谱页面。点击目录列表中的脑图谱数据 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700444951297-d196d196-cf02-45c3-af1a-0c90938286e2.png#averageHue=%23353535&clientId=ue8dab574-33a7-4&from=paste&height=23&id=u1522076b&originHeight=43&originWidth=42&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=732&status=done&style=none&taskId=u06f44bdb-242a-4860-9d2e-1ce366ad669&title=&width=22.4) ，窗口区会打开该数据的详情页面。如果您的工作空间中有很多脑图谱数据，您可以都将它们在右侧的窗口中打开。<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700211426581-addac9ae-3bea-465a-9e60-093174cb45b2.png#averageHue=%23312b28&clientId=ua9419262-3734-4&from=paste&height=600&id=u93fc406a&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=961473&status=done&style=none&taskId=u62c7cbe4-8435-4b05-9e9d-933a397453e&title=&width=920)
+在打开工作空间的情况下，通过点击导航栏 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201321710-8eeb0a77-7d19-4708-813b-412199b8e104.png#averageHue=%23323232&clientId=ud61fefda-3ef2-4&from=paste&height=22&id=a0pRG&originHeight=42&originWidth=43&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=452&status=done&style=none&taskId=u8307d055-b29e-436a-bea3-eff25558274&title=&width=22.933333333333334) 按钮，进入到脑图谱页面。点击目录列表中的脑图谱数据 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700444951297-d196d196-cf02-45c3-af1a-0c90938286e2.png#averageHue=%23353535&clientId=ue8dab574-33a7-4&from=paste&height=23&id=u1522076b&originHeight=43&originWidth=42&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=732&status=done&style=none&taskId=u06f44bdb-242a-4860-9d2e-1ce366ad669&title=&width=22.4) ，窗口区会打开该数据的详情页面。如果您的工作空间中有很多脑图谱数据，您可以都将它们在右侧的窗口中打开。
+
+<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700211426581-addac9ae-3bea-465a-9e60-093174cb45b2.png#averageHue=%23312b28&clientId=ua9419262-3734-4&from=paste&height=600&id=u93fc406a&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=961473&status=done&style=none&taskId=u62c7cbe4-8435-4b05-9e9d-933a397453e&title=&width=920)
 <a name="D8pOp"></a>
 ### 动力学模型页面
 在打开工作空间的情况下，通过点击导航栏 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700444585084-0c2d05c8-86f7-4cff-94db-af92fd4f53f9.png#averageHue=%232c2c2c&clientId=ue8dab574-33a7-4&from=paste&height=18&id=u725d0d8f&originHeight=42&originWidth=42&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=881&status=done&style=none&taskId=ub2dd0e89-4ee8-4464-83b4-67e81493a7d&title=&width=18.400001525878906) 按钮，进入到动力学模型页面。平台提供了多种常见的动力学模型，点击对应的条目![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700445136791-aab27408-a65b-496d-9620-3914bbae892b.png#averageHue=%233a3a3a&clientId=ue8dab574-33a7-4&from=paste&height=18&id=u1f8347a1&originHeight=41&originWidth=41&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=716&status=done&style=none&taskId=udbe1d01c-b319-4221-a799-c17ea57f976&title=&width=17.866668701171875)，可以在窗口区查看对应的动力学模型基本信息、相位分析等信息。
+
 <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700212624915-633354b0-ca7c-45e4-bef6-75f746ac87ae.png#averageHue=%23272626&clientId=ua9419262-3734-4&from=paste&height=600&id=ue917a799&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=155194&status=done&style=none&taskId=u31aa68a6-aa0c-43d9-a4db-4a393dccd9a&title=&width=920)
 <a name="kY28n"></a>
 ### 作业管理页面
@@ -74,7 +79,9 @@
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700212750436-0caf3d30-3722-4f3e-a587-8b78aca1e12a.png#averageHue=%23292929&clientId=ua9419262-3734-4&from=paste&height=600&id=u4e7df8ed&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=87080&status=done&style=none&taskId=u73234700-58e1-4bf3-bc5d-1c901593c3d&title=&width=920)
 <a name="WvV2p"></a>
 ### 内置Jupyter
-如果您想要通过自己编码实现平台未覆盖的功能，可以点击标题栏的“Jupyter”按钮，进入Jupyter解释器页面，在这里实现代码的编写、调试。<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700462936660-ca48669d-4160-4ba8-abd9-b146fb2e305b.png#averageHue=%232c2c2c&clientId=ubb61447e-ed9c-4&from=paste&height=597&id=e4b1H&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=111162&status=done&style=none&taskId=u3e37fc43-1c14-443d-99d4-db01a102744&title=&width=916)
+如果您想要通过自己编码实现平台未覆盖的功能，可以点击标题栏的“Jupyter”按钮，进入Jupyter解释器页面，在这里实现代码的编写、调试。
+
+<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700462936660-ca48669d-4160-4ba8-abd9-b146fb2e305b.png#averageHue=%232c2c2c&clientId=ubb61447e-ed9c-4&from=paste&height=597&id=e4b1H&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=111162&status=done&style=none&taskId=u3e37fc43-1c14-443d-99d4-db01a102744&title=&width=916)
 <a name="CfK06"></a>
 ## 数字孪生脑建模仿真
 <a name="mnqCp"></a>
@@ -93,14 +100,18 @@
 工作空间中保存了不同的项目，在创建“数字孪生脑”之前，我们需要先先择一个存放它的项目.<br />默认的工作空间中已经有了一个示例项目“default”，我们可以选择在它里面进行研究与实验，当然我们也可以[创建属于自己的研究项目（详见示例）.](#EYdSb)
 <a name="f4T1u"></a>
 #### 创建/查看 被试
-被试指真实大脑所属的个体. 在ZJB平台中, 被试用于保存个体信息以及大脑相关的数据等, 如由DTI纤维追踪得到的结构连接矩阵, 来自fMRI的BOLD信号及功能连接, 受体密度分布, 重建的皮层结构等.<br />在研究中，往往需要向项目中导入一个或多个被试。默认的工作空间中已经有了一些示例被试，我们可以查看它的信息，当然我们也可以[创建新的被试（详见示例）.](#dGfIz)<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700211216852-fcb5386c-3452-43d5-ba9b-3973c248821a.png#averageHue=%23222222&clientId=u5f487ac0-86a7-4&from=paste&height=1115&id=ud59d8e19&originHeight=1394&originWidth=2554&originalType=binary&ratio=1&rotation=0&showTitle=false&size=136593&status=done&style=none&taskId=u3ae538b3-fc92-4014-95df-122db6a9602&title=&width=2043.2)<br />平台中，被试页面主要包含以下信息：
+被试指真实大脑所属的个体. 在ZJB平台中, 被试用于保存个体信息以及大脑相关的数据等, 如由DTI纤维追踪得到的结构连接矩阵, 来自fMRI的BOLD信号及功能连接, 受体密度分布, 重建的皮层结构等.<br />在研究中，往往需要向项目中导入一个或多个被试。默认的工作空间中已经有了一些示例被试，我们可以查看它的信息，当然我们也可以[创建新的被试（详见示例）.](#dGfIz)
+
+<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700211216852-fcb5386c-3452-43d5-ba9b-3973c248821a.png#averageHue=%23222222&clientId=u5f487ac0-86a7-4&from=paste&height=1115&id=ud59d8e19&originHeight=1394&originWidth=2554&originalType=binary&ratio=1&rotation=0&showTitle=false&size=136593&status=done&style=none&taskId=u3ae538b3-fc92-4014-95df-122db6a9602&title=&width=2043.2)<br />平台中，被试页面主要包含以下信息：
 
 - 被试名.
 - 被试具体描述.
 - 被试中包含的数据，如结构连接、经验功能连接、皮层数据等.
 <a name="tMDAF"></a>
 #### 创建/设置 数字孪生脑模型
-项目中包含了此项目内所使用到的数字孪生脑模型.<br />示例的项目中已经有了一个示例数字孪生脑模型“test_model”，是由BNA图谱及动力学模型ReducedWongWangExcInh所构成的，我们可以在它的基础上配置仿真参数信息，当然我们也可以[创建新的数字孪生脑模型（详见示例）.](#Afii4)<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700202406983-ca4b61c9-5c11-4465-89cf-f9002604f529.png#averageHue=%23292929&clientId=u80ef789b-7c7b-4&from=paste&height=1395&id=uca48d99d&originHeight=1395&originWidth=2554&originalType=binary&ratio=1.5&rotation=0&showTitle=false&size=142730&status=done&style=none&taskId=u906977b3-233d-4ec8-ac21-99687c32f0c&title=&width=2554)<br />平台中，数字孪生脑模型页面主要包含以下部分内容:
+项目中包含了此项目内所使用到的数字孪生脑模型.<br />示例的项目中已经有了一个示例数字孪生脑模型“test_model”，是由BNA图谱及动力学模型ReducedWongWangExcInh所构成的，我们可以在它的基础上配置仿真参数信息，当然我们也可以[创建新的数字孪生脑模型（详见示例）.](#Afii4)
+
+<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700202406983-ca4b61c9-5c11-4465-89cf-f9002604f529.png#averageHue=%23292929&clientId=u80ef789b-7c7b-4&from=paste&height=1395&id=uca48d99d&originHeight=1395&originWidth=2554&originalType=binary&ratio=1.5&rotation=0&showTitle=false&size=142730&status=done&style=none&taskId=u906977b3-233d-4ec8-ac21-99687c32f0c&title=&width=2554)<br />平台中，数字孪生脑模型页面主要包含以下部分内容:
 
 - 数字孪生脑模型的名字.
 - 数字孪生脑模型所使用的图谱.
@@ -112,7 +123,9 @@
    - 设置仿真时长.
 <a name="xYY0z"></a>
 #### 创建/使用 数字孪生脑
-项目中包含了此项目内所使用到的数字孪生脑.<br />默认的示例项目中已经有了一个示例数字孪生脑“test_dtb”，是由示例被试“test_sub”、示例数字孪生脑模型“test_model”及结构连接构成。我们可以选择对它进行仿真实验，当然我们也可以[创建新的数字孪生脑（详见示例）.](#NjbsX)<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700208405860-9d275077-b25c-4a5a-b209-ffa49d6a2d0d.png#averageHue=%23222222&clientId=u5f487ac0-86a7-4&from=paste&height=1118&id=ue8094769&originHeight=1398&originWidth=2568&originalType=binary&ratio=1&rotation=0&showTitle=false&size=138765&status=done&style=none&taskId=uc16cfc02-ccf5-40e9-b541-b1b1f9f0da5&title=&width=2054.4)<br />平台中，数字孪生脑页面主要包含以下部分内容：
+项目中包含了此项目内所使用到的数字孪生脑.<br />默认的示例项目中已经有了一个示例数字孪生脑“test_dtb”，是由示例被试“test_sub”、示例数字孪生脑模型“test_model”及结构连接构成。我们可以选择对它进行仿真实验，当然我们也可以[创建新的数字孪生脑（详见示例）.](#NjbsX)
+
+<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700208405860-9d275077-b25c-4a5a-b209-ffa49d6a2d0d.png#averageHue=%23222222&clientId=u5f487ac0-86a7-4&from=paste&height=1118&id=ue8094769&originHeight=1398&originWidth=2568&originalType=binary&ratio=1&rotation=0&showTitle=false&size=138765&status=done&style=none&taskId=uc16cfc02-ccf5-40e9-b541-b1b1f9f0da5&title=&width=2054.4)<br />平台中，数字孪生脑页面主要包含以下部分内容：
 
 - 数字孪生脑名字.
 - 数字孪生脑所包含的被试、数字孪生脑模型及连接信息.
@@ -121,7 +134,9 @@
 
 运行基本的数字孪生脑仿真：
 
-- 点击数字孪生脑页面中的“Simulate”按钮，并对此次仿真进行命名。  ![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212044134-df087fdd-b5ab-4e1e-bfb6-76b62945fb9d.png#averageHue=%232b2a2a&clientId=u5f487ac0-86a7-4&from=paste&height=338&id=u0efbf292&originHeight=422&originWidth=444&originalType=binary&ratio=1&rotation=0&showTitle=false&size=12543&status=done&style=none&taskId=uc25bebac-48b6-47d7-b58e-b74da7649b1&title=&width=355.2)
+- 点击数字孪生脑页面中的“Simulate”按钮，并对此次仿真进行命名。  
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212044134-df087fdd-b5ab-4e1e-bfb6-76b62945fb9d.png#averageHue=%232b2a2a&clientId=u5f487ac0-86a7-4&from=paste&height=338&id=u0efbf292&originHeight=422&originWidth=444&originalType=binary&ratio=1&rotation=0&showTitle=false&size=12543&status=done&style=none&taskId=uc25bebac-48b6-47d7-b58e-b74da7649b1&title=&width=355.2)
 - 点击"ADD"按钮，添加监控动态参数（可选）。      
 
   ![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212356957-9f4f6b59-11f7-42bb-b583-ee52381cfb9f.png#averageHue=%2320201f&clientId=u5f487ac0-86a7-4&from=paste&height=342&id=DDs7i&originHeight=428&originWidth=443&originalType=binary&ratio=1&rotation=0&showTitle=false&size=16603&status=done&style=none&taskId=u829ea245-3237-45d9-9d6e-3eefb4a5958&title=&width=354.4)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212368969-f1a21e13-d7dc-4610-812f-4f3d27670486.png#averageHue=%232b2a2a&clientId=u5f487ac0-86a7-4&from=paste&height=334&id=s3ZJu&originHeight=418&originWidth=441&originalType=binary&ratio=1&rotation=0&showTitle=false&size=13330&status=done&style=none&taskId=ua51aa3ab-90cc-4041-828d-ba9e336c21c&title=&width=352.8)
@@ -130,47 +145,76 @@
 
 运行仿真参数探索：
 
-- 点击数字孪生脑页面中的“PSE”按钮，并对此次参数探索进行命名. 点击“ADD”按钮并添加所要探索的参数及范围，更多参数输入格式可参考[高效便捷的参数输入（详见示例）](#T07PZ)：  <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212736939-6fa84bce-064c-4a45-90ef-e3a3696d57e5.png#averageHue=%232c2b2b&clientId=u5f487ac0-86a7-4&from=paste&height=342&id=u931e3044&originHeight=427&originWidth=414&originalType=binary&ratio=1&rotation=0&showTitle=false&size=12704&status=done&style=none&taskId=uecc98a42-0c86-4463-935e-d9cf30498aa&title=&width=331.2)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212871746-29ab18fd-8089-4efc-be13-ec5c18b7c5e4.png#averageHue=%232c2c2c&clientId=u5f487ac0-86a7-4&from=paste&height=342&id=u89c7b603&originHeight=419&originWidth=417&originalType=binary&ratio=1&rotation=0&showTitle=false&size=14817&status=done&style=none&taskId=u801ed3ca-9bf9-47bf-83c1-903804383d1&title=&width=340.6000061035156)
+- 点击数字孪生脑页面中的“PSE”按钮，并对此次参数探索进行命名. 点击“ADD”按钮并添加所要探索的参数及范围，更多参数输入格式可参考[高效便捷的参数输入（详见示例）](#T07PZ)：  <br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212736939-6fa84bce-064c-4a45-90ef-e3a3696d57e5.png#averageHue=%232c2b2b&clientId=u5f487ac0-86a7-4&from=paste&height=342&id=u931e3044&originHeight=427&originWidth=414&originalType=binary&ratio=1&rotation=0&showTitle=false&size=12704&status=done&style=none&taskId=uecc98a42-0c86-4463-935e-d9cf30498aa&title=&width=331.2)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700212871746-29ab18fd-8089-4efc-be13-ec5c18b7c5e4.png#averageHue=%232c2c2c&clientId=u5f487ac0-86a7-4&from=paste&height=342&id=u89c7b603&originHeight=419&originWidth=417&originalType=binary&ratio=1&rotation=0&showTitle=false&size=14817&status=done&style=none&taskId=u801ed3ca-9bf9-47bf-83c1-903804383d1&title=&width=340.6000061035156)
 - 点击"OK"按钮，执行仿真
 
 至此，一个具有真实大脑结构约束和ReducedWongWangExcInh动力学的数字孪生脑便已经仿真得到了数字孪生脑的模拟活动. 
 <a name="P8dvF"></a>
 ### 查看/分析 仿真结果
-数字孪生脑仿真任务（包括参数探索仿真）的结果会被存放在所仿真的数字孪生脑中，点击仿真结果即可对其中的仿真结果进行可视化或分析：   <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700213551570-4203dfe0-f523-44c3-8150-78eea358d542.png#averageHue=%232d2d2c&clientId=u5f487ac0-86a7-4&from=paste&height=230&id=u175e45be&originHeight=288&originWidth=479&originalType=binary&ratio=1&rotation=0&showTitle=false&size=9573&status=done&style=none&taskId=ue4a86b5f-2b23-4321-8cac-6f8135e9342&title=&width=383.2)
+数字孪生脑仿真任务（包括参数探索仿真）的结果会被存放在所仿真的数字孪生脑中，点击仿真结果即可对其中的仿真结果进行可视化或分析：   <br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700213551570-4203dfe0-f523-44c3-8150-78eea358d542.png#averageHue=%232d2d2c&clientId=u5f487ac0-86a7-4&from=paste&height=230&id=u175e45be&originHeight=288&originWidth=479&originalType=binary&ratio=1&rotation=0&showTitle=false&size=9573&status=done&style=none&taskId=ue4a86b5f-2b23-4321-8cac-6f8135e9342&title=&width=383.2)
 <a name="uVySn"></a>
 #### 查看仿真结果
 
-- 点击"Visualization"，进行仿真结果时间序列的可视化页面.   <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700213817843-1236f2a2-4ebe-4f38-ad04-85a04690b550.png#averageHue=%23696868&clientId=u5f487ac0-86a7-4&from=paste&height=1114&id=ue7d10943&originHeight=1393&originWidth=2559&originalType=binary&ratio=1&rotation=0&showTitle=false&size=1216907&status=done&style=none&taskId=u347513fc-43ff-4317-ab53-a927d663928&title=&width=2047.2)
+- 点击"Visualization"，进行仿真结果时间序列的可视化页面.   <br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700213817843-1236f2a2-4ebe-4f38-ad04-85a04690b550.png#averageHue=%23696868&clientId=u5f487ac0-86a7-4&from=paste&height=1114&id=ue7d10943&originHeight=1393&originWidth=2559&originalType=binary&ratio=1&rotation=0&showTitle=false&size=1216907&status=done&style=none&taskId=u347513fc-43ff-4317-ab53-a927d663928&title=&width=2047.2)
 - 此页面展示了时间序列的可视化. 左侧表明大脑皮层不同区域中特定时间活动强度，右侧为所选脑区时间序列的平铺展示. 其中，点击![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700213716240-4a611ca4-553e-4b79-9a10-8cca08597520.png#averageHue=%23259e59&clientId=u5f487ac0-86a7-4&from=paste&height=34&id=udf82a380&originHeight=43&originWidth=64&originalType=binary&ratio=1&rotation=0&showTitle=false&size=696&status=done&style=none&taskId=uf3cfa058-5be4-4d7d-baaa-9ea1fab1c10&title=&width=51.2)按钮可启动动态时间序列可视化，并通过速度轴![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700213862516-445fffca-8e41-4bd8-b143-19eca0243460.png#averageHue=%232d2d2c&clientId=u5f487ac0-86a7-4&from=paste&height=22&id=ubcf1b0b3&originHeight=28&originWidth=263&originalType=binary&ratio=1&rotation=0&showTitle=false&size=1275&status=done&style=none&taskId=uaed0fff9-9797-4db6-97fc-d642541d67e&title=&width=210.4)改变时间遍历的速度，也可以点击下方时间轴定位到具体时刻的活动水平. 也可以在上方改变展示的ColorBar![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700213966266-12523b06-4114-4151-b047-488b51074be3.png#averageHue=%23252524&clientId=u5f487ac0-86a7-4&from=paste&height=43&id=uf1e6eb5b&originHeight=54&originWidth=463&originalType=binary&ratio=1&rotation=0&showTitle=false&size=3195&status=done&style=none&taskId=uf12c84f0-e4b2-462e-8238-0b911fd28fa&title=&width=370.4).
 <a name="cGSet"></a>
 #### 分析仿真结果
 
-- 点击“Analysis”，进行仿真结果的分析. 面板中包含现有对该仿真进行过的分析，点击可对现有分析进行查看，面板中也包含创建新的分析"New Analysis"按钮，点击可创建对该仿真数据新的分析.   <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700214233613-37ebb358-5a57-4178-b822-7dcc8dee3f48.png#averageHue=%232e2d2c&clientId=u5f487ac0-86a7-4&from=paste&height=249&id=uaccbbf3c&originHeight=311&originWidth=319&originalType=binary&ratio=1&rotation=0&showTitle=false&size=10238&status=done&style=none&taskId=u63ee8a4c-7180-43d8-a3f4-a0c80c433e6&title=&width=255.2)
-- 点击"New Analysis"按钮，进入"新分析"页面.   <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700214428881-476ffda0-b17d-4eff-abbf-ca2a5031db89.png#averageHue=%23212121&clientId=u5f487ac0-86a7-4&from=paste&height=1118&id=u9bec5ab8&originHeight=1397&originWidth=2556&originalType=binary&ratio=1&rotation=0&showTitle=false&size=139051&status=done&style=none&taskId=u17c7362f-e5db-4e7a-8b25-187c6eea2e1&title=&width=2044.8)
+- 点击“Analysis”，进行仿真结果的分析. 面板中包含现有对该仿真进行过的分析，点击可对现有分析进行查看，面板中也包含创建新的分析"New Analysis"按钮，点击可创建对该仿真数据新的分析.   <br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700214233613-37ebb358-5a57-4178-b822-7dcc8dee3f48.png#averageHue=%232e2d2c&clientId=u5f487ac0-86a7-4&from=paste&height=249&id=uaccbbf3c&originHeight=311&originWidth=319&originalType=binary&ratio=1&rotation=0&showTitle=false&size=10238&status=done&style=none&taskId=u63ee8a4c-7180-43d8-a3f4-a0c80c433e6&title=&width=255.2)
+- 点击"New Analysis"按钮，进入"新分析"页面.   <br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700214428881-476ffda0-b17d-4eff-abbf-ca2a5031db89.png#averageHue=%23212121&clientId=u5f487ac0-86a7-4&from=paste&height=1118&id=u9bec5ab8&originHeight=1397&originWidth=2556&originalType=binary&ratio=1&rotation=0&showTitle=false&size=139051&status=done&style=none&taskId=u17c7362f-e5db-4e7a-8b25-187c6eea2e1&title=&width=2044.8)
 - 分析页中包含了被分析对象的简要属性信息
-- 点击![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700443128997-4f6cccc3-3edf-4687-9295-3250bccf03c7.png#averageHue=%23aeaa6f&clientId=ucdf3ee29-3e56-4&from=paste&height=48&id=u070b462f&originHeight=60&originWidth=459&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=4613&status=done&style=none&taskId=u341b308a-caa6-4361-8155-b43c02634a8&title=&width=367.2)添加新的分析步骤（可多次添加多个分析），选择分析方法，如此处我们使用自相关的方法对仿真结果的时间序列提取连接信息点击“Run Analysis”执行分析：<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700443369157-f88b5ae3-1600-4843-9763-cfad2a67c66d.png#averageHue=%23626260&clientId=ucdf3ee29-3e56-4&from=paste&height=530&id=Bef0T&originHeight=662&originWidth=1171&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=172097&status=done&style=none&taskId=u86e962cf-49b2-4d69-8c61-03dc0f5f62c&title=&width=936.8)
-- 此处，我们得到了相应的连接矩阵，点击“Advanced Visualization”进入连接矩阵的可视化界面，其关联图谱为被分析数据所在的空间所绑定的图谱.<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700443588800-5eeeb80b-70e4-403a-bd34-2b5aa8e58a66.png#averageHue=%23a0d33a&clientId=ucdf3ee29-3e56-4&from=paste&height=1116&id=u9cfc28b6&originHeight=1395&originWidth=2568&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=780067&status=done&style=none&taskId=uf20ae382-7a02-44b5-bee2-b676a63f306&title=&width=2054.4)<br />选择不同的脑区后，可展示所选脑区间的相关性矩阵，同时也会展示其中权重前25的弦图.
-- 回到分析结果，点击"Save analysis result"将分析的结果保存在所处项目中.<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700444004146-ea571e13-9abb-461a-9e37-508c9522a039.png#averageHue=%233d3d3c&clientId=ucdf3ee29-3e56-4&from=paste&height=517&id=S1vUo&originHeight=646&originWidth=1492&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=183165&status=done&style=none&taskId=u30d50904-d7ee-4542-bebc-2b5dfda12e4&title=&width=1193.6)
+- 点击![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700443128997-4f6cccc3-3edf-4687-9295-3250bccf03c7.png#averageHue=%23aeaa6f&clientId=ucdf3ee29-3e56-4&from=paste&height=48&id=u070b462f&originHeight=60&originWidth=459&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=4613&status=done&style=none&taskId=u341b308a-caa6-4361-8155-b43c02634a8&title=&width=367.2)添加新的分析步骤（可多次添加多个分析），选择分析方法，如此处我们使用自相关的方法对仿真结果的时间序列提取连接信息点击“Run Analysis”执行分析：<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700443369157-f88b5ae3-1600-4843-9763-cfad2a67c66d.png#averageHue=%23626260&clientId=ucdf3ee29-3e56-4&from=paste&height=530&id=Bef0T&originHeight=662&originWidth=1171&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=172097&status=done&style=none&taskId=u86e962cf-49b2-4d69-8c61-03dc0f5f62c&title=&width=936.8)
+- 此处，我们得到了相应的连接矩阵，点击“Advanced Visualization”进入连接矩阵的可视化界面，其关联图谱为被分析数据所在的空间所绑定的图谱.<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700443588800-5eeeb80b-70e4-403a-bd34-2b5aa8e58a66.png#averageHue=%23a0d33a&clientId=ucdf3ee29-3e56-4&from=paste&height=1116&id=u9cfc28b6&originHeight=1395&originWidth=2568&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=780067&status=done&style=none&taskId=uf20ae382-7a02-44b5-bee2-b676a63f306&title=&width=2054.4)<br />选择不同的脑区后，可展示所选脑区间的相关性矩阵，同时也会展示其中权重前25的弦图.
+- 回到分析结果，点击"Save analysis result"将分析的结果保存在所处项目中.<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700444004146-ea571e13-9abb-461a-9e37-508c9522a039.png#averageHue=%233d3d3c&clientId=ucdf3ee29-3e56-4&from=paste&height=517&id=S1vUo&originHeight=646&originWidth=1492&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=183165&status=done&style=none&taskId=u30d50904-d7ee-4542-bebc-2b5dfda12e4&title=&width=1193.6)
 <a name="Ttr39"></a>
 #### 查看分析结果
 在数据中，点击“Analysis”，进行仿真结果的分析. 面板中包含现有对该仿真进行过的分析，点击可对该数据已有的分析进行查看，如上文中我们已经对仿真的时间序列结果提取了仿真的功能连接，此处展示如何对它查看并进行后续分析
 
-- 此处，我们可以对该分析结果进行查看，包含该分析结果的“源信息”（即是由哪一个或哪几个实体所进行的分析）![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700444958142-d2e8919f-0d49-4e3d-a247-0d8a355fffad.png#averageHue=%23252525&clientId=ucdf3ee29-3e56-4&from=paste&height=494&id=ud294d9c3&originHeight=618&originWidth=2184&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=64552&status=done&style=none&taskId=uc6193d43-8a97-4a75-b61e-9618395513f&title=&width=1747.2)
-- 同时，我们可以对此结果进行进一步的分析，添加一个分析并选择皮尔森相关性分析，此处矩阵默认为该分析结果本身，如果我们不读取新的数据直接进行分析，其结果为1。因此，我们需要导入一个对比的数据，比如，点击"Load"选择被试数据的结构连接矩阵或经验功能连接的gid（之后会修改为更直观的数据名），并进行分析.<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445243337-dc129aef-9a41-4a86-ab12-601188527690.png#averageHue=%23212020&clientId=ucdf3ee29-3e56-4&from=paste&height=446&id=u43b75655&originHeight=558&originWidth=1197&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=44726&status=done&style=none&taskId=u649e8d1e-8f52-48d8-9ba4-cb76762e74a&title=&width=957.6)<br />保存此结果，对分析结果的分析同样可以被进行查看及后续的处理. 
+- 此处，我们可以对该分析结果进行查看，包含该分析结果的“源信息”（即是由哪一个或哪几个实体所进行的分析）
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700444958142-d2e8919f-0d49-4e3d-a247-0d8a355fffad.png#averageHue=%23252525&clientId=ucdf3ee29-3e56-4&from=paste&height=494&id=ud294d9c3&originHeight=618&originWidth=2184&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=64552&status=done&style=none&taskId=uc6193d43-8a97-4a75-b61e-9618395513f&title=&width=1747.2)
+- 同时，我们可以对此结果进行进一步的分析，添加一个分析并选择皮尔森相关性分析，此处矩阵默认为该分析结果本身，如果我们不读取新的数据直接进行分析，其结果为1。因此，我们需要导入一个对比的数据，比如，点击"Load"选择被试数据的结构连接矩阵或经验功能连接的gid（之后会修改为更直观的数据名），并进行分析.<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445243337-dc129aef-9a41-4a86-ab12-601188527690.png#averageHue=%23212020&clientId=ucdf3ee29-3e56-4&from=paste&height=446&id=u43b75655&originHeight=558&originWidth=1197&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=44726&status=done&style=none&taskId=u649e8d1e-8f52-48d8-9ba4-cb76762e74a&title=&width=957.6)<br />保存此结果，对分析结果的分析同样可以被进行查看及后续的处理. 
 <a name="sQaRs"></a>
 # 示例
 <a name="EYdSb"></a>
 ## 创建一个新的研究项目
 在平台中，有以下两个方式可以创建一个新的研究项目：
 
-- 点击上方菜单中"New"按钮，选择新建"Project".<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445513744-b4239f3d-4938-437b-9a61-7d9c939a43d4.png#averageHue=%23242423&clientId=ucdf3ee29-3e56-4&from=paste&height=244&id=ub0faa705&originHeight=305&originWidth=543&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=19368&status=done&style=none&taskId=ue3cff4b5-0b22-4660-ba65-2f5a8d479c0&title=&width=434.4)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445543589-13ab21ea-150d-4a06-a8a2-55d6f3afc911.png#averageHue=%23302e2d&clientId=ucdf3ee29-3e56-4&from=paste&height=245&id=u18a2523d&originHeight=190&originWidth=194&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=7904&status=done&style=none&taskId=u34e516e8-d7ea-490d-a15a-428019b3e27&title=&width=250.1999969482422)<br />命名并选择项目挂载的“工作空间”及“项目”即可. 这样的设计在于，实践中在项目里往往存在不同的子项目，因此平台设计了项目的附属机制.   <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445690762-ce3b5639-6c72-444b-9296-40c859db0a26.png#averageHue=%23302f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=246&id=ud464aacf&originHeight=307&originWidth=377&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=18019&status=done&style=none&taskId=u79a0de97-1dc2-4d6e-8481-c5c67ed0ead&title=&width=301.6)
-- 另一个创建研究项目的方法是直接在工作空间目录中，在期望的工作空间/项目名上点击右键，选择新增项目.  <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445894863-cdc8fe5d-9f03-406e-9402-3b99e6b827d6.png#averageHue=%232e2d2c&clientId=ucdf3ee29-3e56-4&from=paste&height=191&id=u3172309e&originHeight=239&originWidth=278&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=12599&status=done&style=none&taskId=u755721f8-0a0d-4347-a6cf-b308206b4e2&title=&width=222.4)
+- 点击上方菜单中"New"按钮，选择新建"Project".<br />
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445513744-b4239f3d-4938-437b-9a61-7d9c939a43d4.png#averageHue=%23242423&clientId=ucdf3ee29-3e56-4&from=paste&height=244&id=ub0faa705&originHeight=305&originWidth=543&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=19368&status=done&style=none&taskId=ue3cff4b5-0b22-4660-ba65-2f5a8d479c0&title=&width=434.4)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445543589-13ab21ea-150d-4a06-a8a2-55d6f3afc911.png#averageHue=%23302e2d&clientId=ucdf3ee29-3e56-4&from=paste&height=245&id=u18a2523d&originHeight=190&originWidth=194&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=7904&status=done&style=none&taskId=u34e516e8-d7ea-490d-a15a-428019b3e27&title=&width=250.1999969482422)<br />命名并选择项目挂载的“工作空间”及“项目”即可. 这样的设计在于，实践中在项目里往往存在不同的子项目，因此平台设计了项目的附属机制.   <br />
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445690762-ce3b5639-6c72-444b-9296-40c859db0a26.png#averageHue=%23302f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=246&id=ud464aacf&originHeight=307&originWidth=377&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=18019&status=done&style=none&taskId=u79a0de97-1dc2-4d6e-8481-c5c67ed0ead&title=&width=301.6)
+- 另一个创建研究项目的方法是直接在工作空间目录中，在期望的工作空间/项目名上点击右键，选择新增项目.  <br />
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700445894863-cdc8fe5d-9f03-406e-9402-3b99e6b827d6.png#averageHue=%232e2d2c&clientId=ucdf3ee29-3e56-4&from=paste&height=191&id=u3172309e&originHeight=239&originWidth=278&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=12599&status=done&style=none&taskId=u755721f8-0a0d-4347-a6cf-b308206b4e2&title=&width=222.4)
 <a name="dGfIz"></a>
 ## 创建新的被试
-与研究项目的创建类似，我们可以通过点击"New Subject"进入被试的创建页面。<br />命名并选择被试挂载的项目<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446543565-e6e9dd5e-ef12-47e2-b40f-a8fe092da995.png#averageHue=%232e2d2d&clientId=ucdf3ee29-3e56-4&from=paste&height=246&id=u38f355ee&originHeight=307&originWidth=374&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=12893&status=done&style=none&taskId=u0a5d060f-7825-422b-968a-7b80d6de76f&title=&width=299.2)<br />在被试页面中，可以导入相关的数据<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446655037-b02416c2-da6b-481d-8b4a-97ecad2b5127.png#averageHue=%23212121&clientId=ucdf3ee29-3e56-4&from=paste&height=403&id=ud5921d52&originHeight=504&originWidth=535&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=26098&status=done&style=none&taskId=u0d81bb20-eecb-4236-a7d9-dcd10737d7f&title=&width=428)
+与研究项目的创建类似，我们可以通过点击"New Subject"进入被试的创建页面。<br />命名并选择被试挂载的项目<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446543565-e6e9dd5e-ef12-47e2-b40f-a8fe092da995.png#averageHue=%232e2d2d&clientId=ucdf3ee29-3e56-4&from=paste&height=246&id=u38f355ee&originHeight=307&originWidth=374&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=12893&status=done&style=none&taskId=u0a5d060f-7825-422b-968a-7b80d6de76f&title=&width=299.2)<br />在被试页面中，可以导入相关的数据<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446655037-b02416c2-da6b-481d-8b4a-97ecad2b5127.png#averageHue=%23212121&clientId=ucdf3ee29-3e56-4&from=paste&height=403&id=ud5921d52&originHeight=504&originWidth=535&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=26098&status=done&style=none&taskId=u0d81bb20-eecb-4236-a7d9-dcd10737d7f&title=&width=428)
 <a name="Afii4"></a>
 ## 创建新的数字孪生脑模型
-类似地，我们可以在 工作空间/项目 中创建一个新的“DTB Model”，并设置相应的信息. 数字孪生脑模型由图谱及动力学模型构成，因此我们需要选择研究所要用到的图谱及动力学模型.<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446819866-73c51f4f-9b73-4ccd-ac24-2bccb99d5265.png#averageHue=%2332302e&clientId=ucdf3ee29-3e56-4&from=paste&height=330&id=u8e4d9770&originHeight=189&originWidth=169&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=7036&status=done&style=none&taskId=u3d5edfa3-3d1e-4184-9cef-e56265b9d92&title=&width=295.1999969482422)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446868146-c5c6b9f8-cd4b-42ac-8688-033780e5af38.png#averageHue=%23302f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=328&id=ud4229364&originHeight=410&originWidth=402&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=17605&status=done&style=none&taskId=uc002a9d6-3b7e-4792-8d5e-c3bcbed751f&title=&width=321.6)<br />随后可以在数字孪生脑模型中修改相关的参数信息
+类似地，我们可以在 工作空间/项目 中创建一个新的“DTB Model”，并设置相应的信息. 数字孪生脑模型由图谱及动力学模型构成，因此我们需要选择研究所要用到的图谱及动力学模型.<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446819866-73c51f4f-9b73-4ccd-ac24-2bccb99d5265.png#averageHue=%2332302e&clientId=ucdf3ee29-3e56-4&from=paste&height=330&id=u8e4d9770&originHeight=189&originWidth=169&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=7036&status=done&style=none&taskId=u3d5edfa3-3d1e-4184-9cef-e56265b9d92&title=&width=295.1999969482422)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446868146-c5c6b9f8-cd4b-42ac-8688-033780e5af38.png#averageHue=%23302f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=328&id=ud4229364&originHeight=410&originWidth=402&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=17605&status=done&style=none&taskId=uc002a9d6-3b7e-4792-8d5e-c3bcbed751f&title=&width=321.6)<br />随后可以在数字孪生脑模型中修改相关的参数信息
 <a name="NjbsX"></a>
 ## 创建数字孪生脑
 类似地，我们可以在 工作空间/项目 中创建一个新的“DTB”，并设置相应的信息. 数字孪生脑由数字孪生脑、被试、被试数据中的连接信息构成，选择合适的信息来创建一个数字孪生脑. <br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700447181981-decfab64-5a66-4c46-a276-03c21f8a71e8.png#averageHue=%23312f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=363&id=u02cdefa2&originHeight=198&originWidth=172&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=7963&status=done&style=none&taskId=u15496267-2ce5-49f0-8d65-0c97cadd880&title=&width=315.6000061035156) ![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700447212678-4f3e9d0f-51e4-432d-b2fa-43d35c896b2c.png#averageHue=%232f2f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=364&id=u9258ddff&originHeight=455&originWidth=376&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=17681&status=done&style=none&taskId=u366dc41a-f47b-43ba-93ff-01a1e0bc39a&title=&width=300.8)
@@ -182,17 +226,24 @@
 - 当涉及到遍历大量数据时，比如对参数_b_e_进行120~150，间隔为1的参数设置时，便可以使用"linspace"语法<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700448238416-a4c45b88-628d-4eb3-9245-ef1db9c20b5b.png#averageHue=%232d2d2c&clientId=ucdf3ee29-3e56-4&from=paste&height=339&id=u30a86ebd&originHeight=424&originWidth=414&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=15088&status=done&style=none&taskId=uc65ce7f2-5bb9-44b9-a8d7-0e820194eed&title=&width=331.2)
 <a name="ipECI"></a>
 ## 选择合适的动力学模型
-节点动力学模型是仿真的基础，你需要选择一个合适的模型，并提供合适的参数。<br />对此，平台提供了动力学模型面板，涵盖了不同的动力学分析功能。节点分析模块中调用了BrainPy的相图分析及分岔分析的算法，我们对平台内的模型及使用平台创建的模型做了自动适配，从而兼容这部分功能.<br />在平台的左侧边栏中选择动力学模型，上方分别有模型信息、相图分析及分岔分析的功能入口，对于任一模型，我们可以同时打开多个相图分析及分岔分析页，修改其中的参数并对比不同的结果.<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700448732307-d76d5e40-d3f7-4f22-baa2-299d1586570d.png#averageHue=%23252525&clientId=ucdf3ee29-3e56-4&from=paste&height=1108&id=u27fe8221&originHeight=1385&originWidth=2545&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=170288&status=done&style=none&taskId=u245ca577-d338-447b-8889-921a24b7403&title=&width=2036)
+节点动力学模型是仿真的基础，你需要选择一个合适的模型，并提供合适的参数。<br />对此，平台提供了动力学模型面板，涵盖了不同的动力学分析功能。节点分析模块中调用了BrainPy的相图分析及分岔分析的算法，我们对平台内的模型及使用平台创建的模型做了自动适配，从而兼容这部分功能.<br />在平台的左侧边栏中选择动力学模型，上方分别有模型信息、相图分析及分岔分析的功能入口，对于任一模型，我们可以同时打开多个相图分析及分岔分析页，修改其中的参数并对比不同的结果.<br />
 
-- 动力学模型信息展示页中，包含模型的微分方程信息、变量初值、参数值及参考文献<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700449277288-d88f9a5e-e656-4f97-a3c0-abb60df311c3.png#averageHue=%23252525&clientId=ucdf3ee29-3e56-4&from=paste&height=1034&id=CyFUw&originHeight=1292&originWidth=1909&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=93954&status=done&style=none&taskId=u57e8d8fe-d13e-4cf8-8bb7-bf9fe5408f6&title=&width=1527.2)
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700448732307-d76d5e40-d3f7-4f22-baa2-299d1586570d.png#averageHue=%23252525&clientId=ucdf3ee29-3e56-4&from=paste&height=1108&id=u27fe8221&originHeight=1385&originWidth=2545&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=170288&status=done&style=none&taskId=u245ca577-d338-447b-8889-921a24b7403&title=&width=2036)
+
+- 动力学模型信息展示页中，包含模型的微分方程信息、变量初值、参数值及参考文献<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700449277288-d88f9a5e-e656-4f97-a3c0-abb60df311c3.png#averageHue=%23252525&clientId=ucdf3ee29-3e56-4&from=paste&height=1034&id=CyFUw&originHeight=1292&originWidth=1909&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=93954&status=done&style=none&taskId=u57e8d8fe-d13e-4cf8-8bb7-bf9fe5408f6&title=&width=1527.2)
 - 相图分析中，
    1. 选择想要分析的状态变量，并设置范围与步长.
    2. 选择轨迹的初值与执行长度.
-   3. 执行相图分析，展示相图分析的结果，如果有定点，便会给出定点坐标<br />![f91e9974e3c3454d2cd0f3d42d040059.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700450308496-a9fb5bcc-3f10-4be0-bb85-aa1e716e2f87.png#averageHue=%23585857&clientId=ucdf3ee29-3e56-4&from=paste&height=750&id=xxbmH&originHeight=937&originWidth=1437&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=141109&status=done&style=none&taskId=uf7e86b43-f376-475f-8f65-84d5c27ecb9&title=&width=1149.6)
+   3. 执行相图分析，展示相图分析的结果，如果有定点，便会给出定点坐标<br />
+
+![f91e9974e3c3454d2cd0f3d42d040059.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700450308496-a9fb5bcc-3f10-4be0-bb85-aa1e716e2f87.png#averageHue=%23585857&clientId=ucdf3ee29-3e56-4&from=paste&height=750&id=xxbmH&originHeight=937&originWidth=1437&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=141109&status=done&style=none&taskId=uf7e86b43-f376-475f-8f65-84d5c27ecb9&title=&width=1149.6)
 - 分岔分析中，
    1. 选择状态变量并设置范围.
    2. 选择想要进行分岔分析的参数并设置范围与步长.
-   3. 执行分岔分析，分岔分析的结果会展示在下方，此时拖动图像中的坐标轴进行旋转，从而可以全方位地观察到不同参数下定点的状态.<br />![9271d8ea55c3f638bd65f7664ce559c4.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700450536683-1c2c1df6-e18e-4ff2-a953-f9a7f7f85014.png#averageHue=%23595858&clientId=ucdf3ee29-3e56-4&from=paste&height=750&id=u93b697a6&originHeight=937&originWidth=1437&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=174473&status=done&style=none&taskId=ud993a693-126f-4160-b454-a04d3bf69ab&title=&width=1149.6)
+   3. 执行分岔分析，分岔分析的结果会展示在下方，此时拖动图像中的坐标轴进行旋转，从而可以全方位地观察到不同参数下定点的状态.<br />
+![9271d8ea55c3f638bd65f7664ce559c4.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700450536683-1c2c1df6-e18e-4ff2-a953-f9a7f7f85014.png#averageHue=%23595858&clientId=ucdf3ee29-3e56-4&from=paste&height=750&id=u93b697a6&originHeight=937&originWidth=1437&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=174473&status=done&style=none&taskId=ud993a693-126f-4160-b454-a04d3bf69ab&title=&width=1149.6)
 <a name="hXPx4"></a>
 ## 添加新的数据分析方法
 数据分析是一个很广泛的功能，不同的数据类型具备非常多的分析方法，研究者对不同的数据往往具有不同的分析需求。可以发现我们并没有在平台中直接纳入非常多的分析方法，与之替代地，我们设计了一套便利的分析框架，使用者可以用非常少量的代码便捷地将所设计的分析方法添加至平台中，并可以自动化地展现在GUI内：<br />首先，在python环境地程序包目录下找到"zjb"库中分析模块的路径（通常是环境路径+"Lib\site-packages\zjb\main\analysis"）中的custom.py文件，并根据提示及示例编写自己的分析方法
@@ -220,5 +271,11 @@ def array_sum(
     return result
 
 ```
-其次，在分析模块中的“__init__.py”文件中暴露该函数接口，如：<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700460352323-5f4bc4e8-13b1-439a-92e9-32649af4db29.png#averageHue=%2377683f&clientId=ucdf3ee29-3e56-4&from=paste&height=374&id=u8f94fe28&originHeight=468&originWidth=524&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=40683&status=done&style=none&taskId=u41b15bca-bd85-4d1b-a6bc-113fd005896&title=&width=419.2)<br />即可完成对自定义分析方法的添加。<br />我们来看看GUI中会发生什么：<br />此时当我们选择一个矩阵数据并进行分析，如某一仿真结果提取的功能连接，在分析方法的选择中便会出现所添加的“array_sun”方法：<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700460512529-1a29d5ea-e21a-4538-8d59-138e95d37776.png#averageHue=%23272626&clientId=ucdf3ee29-3e56-4&from=paste&height=720&id=u6097b9be&originHeight=900&originWidth=2249&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=82867&status=done&style=none&taskId=ue44be8f1-0ac6-43be-942e-0eeccaf5930&title=&width=1799.2)<br />其中，权重weight_1及weight_2分别表示了两个相加矩阵的权重，可以进行修改，两个矩阵默认为当前分析数据的data属性，点击“load”可以导入项目中已有数据，比如此处我们导入另一功能连接矩阵并运行分析：<br />![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700460748517-48aea179-445f-41b4-82ef-b116568bf4d7.png#averageHue=%23616160&clientId=ucdf3ee29-3e56-4&from=paste&height=526&id=ub4886b46&originHeight=658&originWidth=1304&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=180144&status=done&style=none&taskId=ua108dcc6-9536-4e45-b2cf-665257c364e&title=&width=1043.2)<br />如此便成功实现了自定义分析方法的添加！
+其次，在分析模块中的“__init__.py”文件中暴露该函数接口，如：<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700460352323-5f4bc4e8-13b1-439a-92e9-32649af4db29.png#averageHue=%2377683f&clientId=ucdf3ee29-3e56-4&from=paste&height=374&id=u8f94fe28&originHeight=468&originWidth=524&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=40683&status=done&style=none&taskId=u41b15bca-bd85-4d1b-a6bc-113fd005896&title=&width=419.2)<br />即可完成对自定义分析方法的添加。<br />我们来看看GUI中会发生什么：<br />此时当我们选择一个矩阵数据并进行分析，如某一仿真结果提取的功能连接，在分析方法的选择中便会出现所添加的“array_sun”方法：<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700460512529-1a29d5ea-e21a-4538-8d59-138e95d37776.png#averageHue=%23272626&clientId=ucdf3ee29-3e56-4&from=paste&height=720&id=u6097b9be&originHeight=900&originWidth=2249&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=82867&status=done&style=none&taskId=ue44be8f1-0ac6-43be-942e-0eeccaf5930&title=&width=1799.2)<br />其中，权重weight_1及weight_2分别表示了两个相加矩阵的权重，可以进行修改，两个矩阵默认为当前分析数据的data属性，点击“load”可以导入项目中已有数据，比如此处我们导入另一功能连接矩阵并运行分析：<br />
+
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700460748517-48aea179-445f-41b4-82ef-b116568bf4d7.png#averageHue=%23616160&clientId=ucdf3ee29-3e56-4&from=paste&height=526&id=ub4886b46&originHeight=658&originWidth=1304&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=180144&status=done&style=none&taskId=ua108dcc6-9536-4e45-b2cf-665257c364e&title=&width=1043.2)<br />如此便成功实现了自定义分析方法的添加！
 
