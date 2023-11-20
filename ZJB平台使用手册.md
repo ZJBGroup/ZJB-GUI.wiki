@@ -11,25 +11,30 @@
 
 - 顶部标题栏包含平台名称、logo、新建按钮 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700200583110-74d1dbe0-f349-43e0-a46d-045ff4dabd18.png#averageHue=%23282725&clientId=ud61fefda-3ef2-4&from=paste&height=18&id=ua3adc30e&originHeight=39&originWidth=93&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=780&status=done&style=none&taskId=u2ca82fe8-9dd7-4678-96f9-a51f08a5528&title=&width=43) 、打开按钮 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700200562429-0690af27-f740-47cf-9392-fdf0500ac5e3.png#averageHue=%23272524&clientId=ud61fefda-3ef2-4&from=paste&height=18&id=u1963d410&originHeight=43&originWidth=110&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=791&status=done&style=none&taskId=u8a72b338-b4c0-4275-87a4-c0eaf9564c4&title=&width=46) 和Jupyter按钮 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700200608687-908f4a62-5df4-4f03-a3dc-21ce33cdf70f.png#averageHue=%232a2825&clientId=ud61fefda-3ef2-4&from=paste&height=18&id=uadd92ea9&originHeight=39&originWidth=100&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=757&status=done&style=none&taskId=ud8fa1fd6-b1f1-467d-aa6e-87c874405a0&title=&width=46) 。
 - 左侧导航栏包含按钮：展开导航栏![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700205273538-dd976d5c-feae-4976-a119-424dbd5904c5.png#averageHue=%232a2a2a&clientId=ud61fefda-3ef2-4&from=paste&height=18&id=u7e0d6380&originHeight=47&originWidth=47&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=260&status=done&style=none&taskId=u5d74fcc7-6d4b-4792-89c9-6c5916a829a&title=&width=18)、数字孪生脑![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201274471-b07ad81d-91b0-4c33-955d-c925bfa50a3e.png#averageHue=%23363636&clientId=ud61fefda-3ef2-4&from=paste&height=24&id=u4ce71555&originHeight=45&originWidth=49&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=897&status=done&style=none&taskId=u4a67941b-d813-42e8-a76b-b62a45c81a6&title=&width=26.133333333333333)、脑图谱![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201321710-8eeb0a77-7d19-4708-813b-412199b8e104.png#averageHue=%23323232&clientId=ud61fefda-3ef2-4&from=paste&height=22&id=u5598e02d&originHeight=42&originWidth=43&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=452&status=done&style=none&taskId=u8307d055-b29e-436a-bea3-eff25558274&title=&width=22.933333333333334)、动力学模型![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201350871-b214ec98-a47f-4244-be4e-374b9fe745e6.png#averageHue=%232c2c2c&clientId=ud61fefda-3ef2-4&from=paste&height=23&id=u7b8f19dd&originHeight=43&originWidth=43&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=882&status=done&style=none&taskId=u7bab1475-b08f-4b3b-939f-b06564254ec&title=&width=22.933333333333334)、作业管理![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201374735-5ea4341c-46cd-423a-958c-beb3e56d716b.png#averageHue=%232d2d2d&clientId=ud61fefda-3ef2-4&from=paste&height=24&id=uc35ebdb1&originHeight=45&originWidth=45&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=859&status=done&style=none&taskId=uf20397c9-832e-4642-ad69-37cf548ea5e&title=&width=24)、设置页![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700446981240-5040010d-4b38-4a7b-935c-546eedc8829d.png#averageHue=%23343434&clientId=ue8dab574-33a7-4&from=paste&height=22&id=jfaeB&originHeight=42&originWidth=41&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=1017&status=done&style=none&taskId=u05ee8110-2036-4ea3-8184-f03cb3e2d88&title=&width=21.866666666666667)，点击按钮可以进入对应内容的目录页。
-- 窗口区默认显示Welcome页面，提供新建工作空间![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201976541-50a5d8e4-69fb-490d-8da5-914f7a31c07b.png#averageHue=%232c2a29&clientId=ud61fefda-3ef2-4&from=paste&height=25&id=uce2e4e54&originHeight=47&originWidth=205&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=2158&status=done&style=none&taskId=u567ba0a6-d770-447b-be98-a11b4df1af5&title=&width=109.33333333333333)和打开工作空间![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700202006322-9567d83e-366e-4439-85f8-b117299a7471.png#averageHue=%232a2827&clientId=ud61fefda-3ef2-4&from=paste&height=25&id=uf0eea240&originHeight=47&originWidth=227&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=1977&status=done&style=none&taskId=u634ae985-3ffc-4679-ad30-04e542edb61&title=&width=121.06666666666666)等操作。
+- 窗口区默认显示Welcome页面，提供新建工作空间![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700201976541-50a5d8e4-69fb-490d-8da5-914f7a31c07b.png#averageHue=%232c2a29&clientId=ud61fefda-3ef2-4&from=paste&height=25&id=uce2e4e54&originHeight=47&originWidth=205&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=2158&status=done&style=none&taskId=u567ba0a6-d770-447b-be98-a11b4df1af5&title=&width=109.33333333333333)和打开工作空间![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700202006322-9567d83e-366e-4439-85f8-b117299a7471.png#averageHue=%232a2827&clientId=ud61fefda-3ef2-4&from=paste&height=25&id=uf0eea240&originHeight=47&originWidth=227&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=1977&status=done&style=none&taskId=u634ae985-3ffc-4679-ad30-04e542edb61&title=&width=121.06666666666666)等操作。  
+
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700189735606-a9ddf274-63f7-4793-bae0-eed5f442b5cb.png#averageHue=%23201f1c&clientId=ud61fefda-3ef2-4&from=paste&height=595&id=ua7aec40c&originHeight=1118&originWidth=1720&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=278074&status=done&style=none&taskId=u5951ca67-f725-4671-90d0-4841cdeaf0e&title=&width=915)
 <a name="sdb0w"></a>
 ### 新建/打开工作空间
 “工作空间”为一个独立的本地数据库，在使用平台进行数字孪生脑仿真时，创建、生成的所有数据，都保存在这个工作空间对应的本地数据库中。因此，使用数字孪生脑的第一步需要您新建或者打开一个工作空间。
 
 1. 新建工作空间
-- 可以通过“标题栏->New->New Workspace”或者“Welcome页->New Workspace”进入创建工作空间的窗口。
+- 可以通过“标题栏->New->New Workspace”或者“Welcome页->New Workspace”进入创建工作空间的窗口。  
+
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700203301444-5a93fc86-96c9-4a58-aea6-8a2219411e35.png#averageHue=%2322211f&clientId=ud61fefda-3ef2-4&from=paste&height=600&id=u662d0d9c&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=366347&status=done&style=none&taskId=ud6e9ab29-6c3c-45e2-9bfc-7a90954e365&title=&width=920)
 
-- 为工作空间取一个名字，并选择工作空间的存储路径，即成功创建工作空间。工作空间名称支持1至20个由数字、大小写字母及下划线组成的字符串。
+- 为工作空间取一个名字，并选择工作空间的存储路径，即成功创建工作空间。工作空间名称支持1至20个由数字、大小写字母及下划线组成的字符串。  
+
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700204487482-2907fc50-5a56-40e0-bf83-92ea045b69ec.png#averageHue=%232e2e2d&clientId=ud61fefda-3ef2-4&from=paste&height=211&id=u3a072ddb&originHeight=396&originWidth=477&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=16150&status=done&style=none&taskId=uc9f5abb7-1832-42ed-8cc9-6047e7c293d&title=&width=254.4)
 
-- 创建完成后，自动打开该工作空间，并在目录列表中显示工作空间的根目录。
+- 创建完成后，自动打开该工作空间，并在目录列表中显示工作空间的根目录。  
+
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700204940305-1b339251-4f6e-45d2-9443-ee9d91759273.png#averageHue=%2323221b&clientId=ud61fefda-3ef2-4&from=paste&height=291&id=u41096f9a&originHeight=546&originWidth=1717&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=152114&status=done&style=none&taskId=u54137778-278a-4b00-939a-27a3dc45b5c&title=&width=915.7333333333333)
 
 2. 打开工作空间
 
-若您已经通过数字孪生脑平台建立了其他的工作空间，可以通过“标题栏->Open->WorkSpace”或者“Welcome页->Open Workspace”操作，打开您本地已有的工作空间。此外，您还可以通过“标题栏->Open”或者“Welcome页->RECENT”快捷的打开您近期打开过的工作空间。
+若您已经通过数字孪生脑平台建立了其他的工作空间，可以通过“标题栏->Open->WorkSpace”或者“Welcome页->Open Workspace”操作，打开您本地已有的工作空间。此外，您还可以通过“标题栏->Open”或者“Welcome页->RECENT”快捷的打开您近期打开过的工作空间。  
+
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700205392217-53bea343-18fa-4803-b3f2-bb6202a8e3a2.png#averageHue=%2321201d&clientId=ud61fefda-3ef2-4&from=paste&height=600&id=u23824901&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=263944&status=done&style=none&taskId=ue9e7b409-2269-4bd6-95cc-1c5250ad1c0&title=&width=920)
 <a name="IYZM3"></a>
 ### 数字孪生脑页面
@@ -112,7 +117,8 @@
 - 数字孪生脑模型所使用的图谱.
 - 数字孪生脑模型所使用的动力学模型.
 - 数字孪生脑模型的动力学信息，包括变量、参数等，我们可以在此设置变量初值及非默认的动力学参数. 进一步地，我们也可以设置脑区异质性的参数或使用与被试数据关联的参数.
-- 仿真配置信息![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700202715732-098c4898-b4fb-4f65-8ac9-d2482392294e.png#averageHue=%23292828&clientId=u80ef789b-7c7b-4&from=paste&height=367&id=u9a972ca7&originHeight=367&originWidth=2224&originalType=binary&ratio=1.5&rotation=0&showTitle=false&size=27303&status=done&style=none&taskId=uef805e80-a824-4dba-9c14-51892d5a3d1&title=&width=2224)
+- 仿真配置信息  
+![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700202715732-098c4898-b4fb-4f65-8ac9-d2482392294e.png#averageHue=%23292828&clientId=u80ef789b-7c7b-4&from=paste&height=367&id=u9a972ca7&originHeight=367&originWidth=2224&originalType=binary&ratio=1.5&rotation=0&showTitle=false&size=27303&status=done&style=none&taskId=uef805e80-a824-4dba-9c14-51892d5a3d1&title=&width=2224)
    - 我们可以选择不同的微分方程求解器类型，并设置噪声，默认会使用时间步长为0.1(单位取决于动力学模型本身)的欧拉法求解器.![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700202882551-d1c7512f-dabf-400c-95b6-a1fb68df1a07.png#averageHue=%232c2c2c&clientId=u80ef789b-7c7b-4&from=paste&height=171&id=u68e06247&originHeight=171&originWidth=777&originalType=binary&ratio=1.5&rotation=0&showTitle=false&size=7209&status=done&style=none&taskId=u90204de9-41fe-4cb0-a4e0-a9d2a5ac663&title=&width=777)
    - 添加一个或多个监测器，并设置所观测物理量. 其中`Raw`监测器在每一个时间步进行采样后输出结果; `SubSample`监测器在固定间隔的时间步离散采样并输出结果; `TemporalAverage`在固定间隔的时间步内连续采样并将间隔内的结果平均后输出; `BOLD`监测器在每个时间步进行采样, 将其作为血氧气球模型的输入, 然后在固定间隔的时间步采样血氧气球模型的结果作为输出.![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700203102165-b1aa50d6-04e4-4907-bda4-d213f02ecef1.png#averageHue=%232a2929&clientId=u80ef789b-7c7b-4&from=paste&height=291&id=uf606bfa9&originHeight=291&originWidth=789&originalType=binary&ratio=1.5&rotation=0&showTitle=false&size=13003&status=done&style=none&taskId=u989942cf-3cea-4038-9930-18dd40f8cff&title=&width=789)
    - 设置仿真时长.
@@ -212,7 +218,8 @@
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446819866-73c51f4f-9b73-4ccd-ac24-2bccb99d5265.png#averageHue=%2332302e&clientId=ucdf3ee29-3e56-4&from=paste&height=330&id=u8e4d9770&originHeight=189&originWidth=169&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=7036&status=done&style=none&taskId=u3d5edfa3-3d1e-4184-9cef-e56265b9d92&title=&width=295.1999969482422)![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700446868146-c5c6b9f8-cd4b-42ac-8688-033780e5af38.png#averageHue=%23302f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=328&id=ud4229364&originHeight=410&originWidth=402&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=17605&status=done&style=none&taskId=uc002a9d6-3b7e-4792-8d5e-c3bcbed751f&title=&width=321.6)<br />随后可以在数字孪生脑模型中修改相关的参数信息
 <a name="NjbsX"></a>
 ## 创建数字孪生脑
-类似地，我们可以在 工作空间/项目 中创建一个新的“DTB”，并设置相应的信息. 数字孪生脑由数字孪生脑、被试、被试数据中的连接信息构成，选择合适的信息来创建一个数字孪生脑.
+类似地，我们可以在 工作空间/项目 中创建一个新的“DTB”，并设置相应的信息. 数字孪生脑由数字孪生脑、被试、被试数据中的连接信息构成，选择合适的信息来创建一个数字孪生脑.  
+
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700447181981-decfab64-5a66-4c46-a276-03c21f8a71e8.png#averageHue=%23312f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=363&id=u02cdefa2&originHeight=198&originWidth=172&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=7963&status=done&style=none&taskId=u15496267-2ce5-49f0-8d65-0c97cadd880&title=&width=315.6000061035156) ![image.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700447212678-4f3e9d0f-51e4-432d-b2fa-43d35c896b2c.png#averageHue=%232f2f2e&clientId=ucdf3ee29-3e56-4&from=paste&height=364&id=u9258ddff&originHeight=455&originWidth=376&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=17681&status=done&style=none&taskId=u366dc41a-f47b-43ba-93ff-01a1e0bc39a&title=&width=300.8)
 <a name="T07PZ"></a>
 ## 高效便捷的参数输入
@@ -238,7 +245,8 @@
 - 分岔分析中，
    1. 选择状态变量并设置范围.
    2. 选择想要进行分岔分析的参数并设置范围与步长.
-   3. 执行分岔分析，分岔分析的结果会展示在下方，此时拖动图像中的坐标轴进行旋转，从而可以全方位地观察到不同参数下定点的状态.  
+   3. 执行分岔分析，分岔分析的结果会展示在下方，此时拖动图像中的坐标轴进行旋转，从而可以全方位地观察到不同参数下定点的状态.    
+
 ![9271d8ea55c3f638bd65f7664ce559c4.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700450536683-1c2c1df6-e18e-4ff2-a953-f9a7f7f85014.png#averageHue=%23595858&clientId=ucdf3ee29-3e56-4&from=paste&height=750&id=u93b697a6&originHeight=937&originWidth=1437&originalType=binary&ratio=1.25&rotation=0&showTitle=false&size=174473&status=done&style=none&taskId=ud993a693-126f-4160-b454-a04d3bf69ab&title=&width=1149.6)
 <a name="hXPx4"></a>
 ## 添加新的数据分析方法
