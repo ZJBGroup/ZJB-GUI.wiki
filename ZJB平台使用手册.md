@@ -44,7 +44,7 @@
 
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700206690889-7f944bd6-712c-483b-b403-caf2ea07f6e7.png#averageHue=%23201f1c&clientId=ud61fefda-3ef2-4&from=paste&height=600&id=u6bcd2599&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=294132&status=done&style=none&taskId=ub7b4a2d0-018d-4201-b031-aca63c64c82&title=&width=920)
 
-- 工作空间 Workspace 是一个特殊的项目 Project，他们都包含子Project、Subject、DTB Model、DTB。右键目录列表中的条目可进行新建或删除各类数据的操作。左键点击目录中的各个数据条目能够在右侧窗口区打开该数据的详情页面，所有页面都可以通过tab标签中的按钮进行关闭。
+- 工作空间 Workspace 是一个特殊的项目 Project，他们都包含子Project、Subject、DTB Model、DTB。右键目录列表中的条目可进行新建或删除各类数据的操作。左键点击目录中的各个数据条目能够在右侧窗口区打开该数据的详情页面，所有页面都可以通过tab标签中的按钮进行关闭。左键双击可打开或折叠子目录。
 
 ![image.png](https://cdn.nlark.com/yuque/0/2023/png/21489474/1700211597630-b62432aa-ee4b-4506-b827-2c836cd4d3cb.png#averageHue=%23262626&clientId=ua9419262-3734-4&from=paste&height=600&id=ue30501b5&originHeight=1125&originWidth=1725&originalType=binary&ratio=1.875&rotation=0&showTitle=false&size=134648&status=done&style=none&taskId=u1b478d21-a46d-4ee0-b7aa-7a06e46bb2e&title=&width=920)
 <a name="vQPGR"></a>
@@ -91,7 +91,7 @@
 ### 创建一个“数字孪生脑”（dtb）
 ![c9a5ba545204b55d02459976fa4e1c9.png](https://cdn.nlark.com/yuque/0/2023/png/1044341/1700199473763-a1675e3b-32cf-469a-9365-70929c8dc8f5.png#averageHue=%2312110a&clientId=u80ef789b-7c7b-4&from=paste&height=261&id=udd4ae3f6&originHeight=391&originWidth=1256&originalType=binary&ratio=1.5&rotation=0&showTitle=false&size=295210&status=done&style=none&taskId=u22507da7-fcd3-4894-b9f9-5e2e1704253&title=&width=837.3333333333334)
 
-- 一个数字孪生脑（dtb）指的是由真实大脑信息所约束的数字化大脑. 如图所示，在平台中其主要由被试（subject），数字孪生脑模型（dtb model）及连接信息构成.
+- 一个数字孪生脑（dtb）指的是由真实大脑信息所约束的数字化大脑. 如图所示，在平台中其主要由数字孪生脑模型（dtb model），被试（subject），及选择的适合的连接信息构成.
 - 一个被试表示真实大脑所属的个体，在平台中, 被试用于保存个体信息以及大脑相关的数据等, 如由DTI纤维追踪得到的结构连接矩阵, 来自fMRI的BOLD信号及功能连接, 受体密度分布, 重建的皮层结构等.
 - 数字孪生脑模型由图谱（atlas）及节点动力学模型（dynamics model）构成，分别表示大脑的生物分区与各个节点随时间演化的动力学信息.
 - 连接信息是数字孪生脑的结构基础, 定义了数字孪生脑中各个脑区之间的连接强度.
